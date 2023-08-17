@@ -1,3 +1,10 @@
+# Important information
+
+This fork is no longer the actively developed version of PIA and it might fade out of date! We keep this repo, as there are several publications linking to this place.
+
+The new main repository is now located at https://github.com/medbioinf/pia
+
+
 # PIA - Protein Inference Algorithms
 
 PIA is a toolbox for MS based protein inference and identification analysis.
@@ -11,7 +18,7 @@ you to inspect your peptide spectrum matches, calculate FDR values across
 different search engine results and visualize the correspondence between PSMs,
 peptides and proteins.
 
-![PIA - Logo](https://github.com/mpc-bioinformatics/pia/wiki/pia_logo.png)
+![PIA - Logo](https://github.com/medbioinf/pia/wiki/pia_logo.png)
 
 
 ## PIA in a nutshell
@@ -38,60 +45,5 @@ PIA can be called via the command line (also in Docker containers) or in the
 workflow environment KNIME, which allows a seamless integration into OpenMS
 workflows.
 
-![The PIA Analysis Viewer in KNIME](https://github.com/mpc-bioinformatics/pia/wiki/KNIME_analysis_view.png)
+![The PIA Analysis Viewer in KNIME](https://github.com/medbioinf/pia/wiki/KNIME_analysis_view.png)
 
-
-## Download
-
-PIA is fully integrated into KNIME. You can easily install it from the trusted
-community contributions repository, which is available in all newer KNIME
-versions. Please use always the newest version of KNIME before submitting any
-bugs or issues.
-More information on how to install and run PIA inside KNIME can be found in 
-[the wiki about PIA in KNIME](https://github.com/mpc-bioinformatics/pia/wiki/Running-PIA-via-KNIME).
-
-For the command line you can download the latest released version
-[here](https://github.com/mpc-bioinformatics/pia/releases/latest).
-
-
-## Tutorial
-
-The tutorial as PDF can be downloaded
-[here](https://github.com/mpc-bioinformatics/pia-tutorial/blob/master/pia_tutorial.pdf),
-the required data are available [here](https://github.com/mpc-bioinformatics/pia-tutorial/tree/master/data)
-and the workflows [here](https://github.com/mpc-bioinformatics/pia-tutorial/tree/master/workflows)
-(all data is also available in the tutorial repository at https://github.com/mpc-bioinformatics/pia-tutorial/).
-
-
-## Documentation
-
-For further documentation please refer to the Wiki (https://github.com/mpc-bioinformatics/pia/wiki) on github.
-
-
-## Problems, Bugs and Issues
-
-If you have any problems with PIA or find bugs and other issues, please use the
-issue tracker of GitHub (https://github.com/mpc-bioinformatics/pia/issues).
-
-
-## Citation and Publication
-
-If you found PIA useful for your work, please cite the following publications:
-
-https://www.ncbi.nlm.nih.gov/pubmed/25938255
-
-https://www.ncbi.nlm.nih.gov/pubmed/30474983
-
-
-## Funding
-
-The development of PIA is funded by ELIXIR / de.NBI, the German Network for Bioinformatics Infrastructure.
-
-[![de.NBI logo](https://www.denbi.de/templates/nbimaster/img/denbi-logo-color.svg)](https://www.denbi.de/)
-
-
-## Authors of PIA
- 
-The programming work on PIA was performed by Julian Uszkoreit (Ruhr University
-Bochum, Medizinisches Proteom-Center), and Yasset Perez-Riverol  (European
-Bioinformatics Institute (EMBL-EBI), Cambridge)
